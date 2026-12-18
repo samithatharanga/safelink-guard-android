@@ -1,0 +1,6 @@
+{
+  "name": "SafeLink Guard",
+  "description": "Privacy-first on-device phishing SMS, scam message, suspicious URL, and QR code destination analyzer with English, Sinhala, and Tamil support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

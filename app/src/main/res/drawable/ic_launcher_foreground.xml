@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Shield outline strictly inside 66dp safe zone (center 54,54; bounds 28..80, 24..84) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,24 L78,33.5 V52.5 C78,67.5 67.6,78.6 54,83.5 C40.4,78.6 30,67.5 30,52.5 V33.5 Z"
+        android:strokeWidth="5.0"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Chain-link left capsule -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M48.8,44.0 H44.4 A4.0,4.0 0 0,0 44.4,52.0 H48.8"
+        android:strokeWidth="4.2"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Chain-link right capsule -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M59.2,44.0 H63.6 A4.0,4.0 0 0,1 63.6,52.0 H59.2"
+        android:strokeWidth="4.2"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Chain-link center bar -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M49.4,48.0 H58.6"
+        android:strokeWidth="4.2"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+
+    <!-- Small verification checkmark -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M46.2,63.2 L51.5,68.5 L62.2,57.8"
+        android:strokeWidth="4.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

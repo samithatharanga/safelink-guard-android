@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SafeLink Guard</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_scan">පරීක්ෂාව</string>
+    <string name="nav_history">ඉතිහාසය</string>
+    <string name="nav_guide">මඟපෙන්වීම</string>
+
+    <!-- Content Descriptions & Accessibility -->
+    <string name="cd_app_logo">SafeLink Guard ලාංඡනය</string>
+    <string name="cd_toggle_theme">ආලෝක හෝ අඳුරු තේමාව මාරු කරන්න</string>
+    <string name="cd_clear_input">පණිවිඩය මකන්න</string>
+    <string name="cd_back">ආපසු යන්න</string>
+    <string name="cd_delete_scan">පරීක්ෂා වාර්තාව මකන්න</string>
+    <string name="cd_expand_card">විස්තර පෙන්වන්න හෝ සඟවන්න</string>
+
+    <!-- Home / Quick Scan Screen -->
+    <string name="home_subtitle">SMS, WhatsApp සබැඳි සහ QR කේත විවෘත කිරීමට පෙර පරීක්ෂා කරන්න</string>
+    <string name="input_card_title">සැකසහිත පණිවිඩය හෝ සබැඳිය අලවන්න</string>
+    <string name="input_placeholder">SMS, WhatsApp/Telegram පණිවිඩය හෝ වෙබ් සබැඳිය මෙහි අලවන්න…</string>
+    <string name="btn_paste">අලවන්න</string>
+    <string name="btn_analyze_risk">අවදානම පරීක්ෂා කරන්න</string>
+    <string name="samples_section_title">උදාහරණයක් පරීක්ෂා කරන්න</string>
+    <string name="sample_bank_label">බැංකු OTP වංචාව</string>
+    <string name="sample_courier_label">ව්‍යාජ පාර්සල් ගාස්තු</string>
+    <string name="sample_safe_label">ආරක්ෂිත නිල පණිවිඩය</string>
+    <string name="sample_bank_text">හදිසි: ඔබගේ BOC ගිණුම පැය 24 කින් අවහිර කරනු ලැබේ. වහාම http://boc-verify-lk.xyz/login වෙත ගොස් KYC සහ OTP තහවුරු කරන්න.</string>
+    <string name="sample_courier_text">SL Post: ලිපිනය සම්පූර්ණ නොමැති බැවින් ඔබගේ පාර්සලය රඳවා ඇත. රු. 250 රේගු ගාස්තු ගෙවීමට https://bit.ly/slpost-fee-pay වෙත පිවිසෙන්න.</string>
+    <string name="sample_safe_text">Dialog: ඔබගේ මාසික බිල්පත රු. 1,450.00 කි. ඔබට https://www.dialog.lk/myaccount වෙතින් ආරක්ෂිතව විස්තර බැලිය හැක.</string>
+    <string name="empty_input_warning">කරුණාකර පළමුව පණිවිඩයක් හෝ සබැඳියක් ඇතුළත් කරන්න.</string>
+    <string name="clipboard_empty_notice">පිටපත් කළ පෙළක් හමු නොවීය.</string>
+
+    <!-- QR Code Card & Sheet -->
+    <string name="qr_card_title">QR සබැඳිය පරීක්ෂා කරන්න</string>
+    <string name="qr_card_subtitle">විවෘත නොකර QR කේතය යොමු වන ස්ථානය බලන්න</string>
+    <string name="qr_sheet_title">QR කේතයේ ගමනාන්තය පරීක්ෂා කරන්න</string>
+    <string name="qr_sheet_subtitle">SafeLink Guard කිසි විටෙක QR සබැඳි ස්වයංක්‍රීයව විවෘත නොකරයි.</string>
+    <string name="qr_camera_tab">කැමරාව</string>
+    <string name="qr_manual_tab">ලියන්න / රූපය</string>
+    <string name="qr_grant_camera">කැමරාවට අවසර දෙන්න</string>
+    <string name="qr_camera_permission_rationale">QR කේතයක් ස්කෑන් කර එහි සබැඳිය ආරක්ෂිතව පරීක්ෂා කිරීමට කැමරා අවසරය අවශ්‍ය වේ.</string>
+    <string name="qr_camera_unavailable">මෙහි කැමරා පෙරදසුන ලබා ගත නොහැක. රූපයක් තෝරන්න හෝ පහතින් QR සබැඳිය ඇතුළත් කරන්න.</string>
+    <string name="qr_pick_image">තිර රූපයකින් QR පරීක්ෂා කරන්න</string>
+    <string name="qr_no_code_in_image">එම රූපයේ QR කේතයක් හමු නොවීය. පහතින් සබැඳිය ඇතුළත් කර බලන්න.</string>
+    <string name="qr_manual_label">QR පෙළ හෝ වෙබ් ලිපිනය</string>
+    <string name="qr_manual_placeholder">උදා: https://pay-verify.xyz/promo</string>
+    <string name="qr_inspect_button">QR සබැඳිය පරීක්ෂා කරන්න</string>
+
+    <!-- Home Summary Strip -->
+    <string name="summary_total_scanned">පරීක්ෂා කළ</string>
+    <string name="summary_threats_caught">අවදානම්</string>
+    <string name="summary_last_scan">අවසන් පරීක්ෂාව</string>
+    <string name="summary_none">තවම නැත</string>
+
+    <!-- Verdicts -->
+    <string name="verdict_safe">ආරක්ෂිතයි</string>
+    <string name="verdict_suspicious">සැකසහිතයි</string>
+    <string name="verdict_high_risk">ඉහළ අවදානම්</string>
+    <string name="verdict_safe_summary">පැහැදිලි වංචා සලකුණු හමු නොවීය. එහෙත් අනපේක්ෂිත ඉල්ලීම් ගැන සැමවිටම සැලකිලිමත් වන්න.</string>
+    <string name="verdict_suspicious_summary">සැකසහිත ලක්ෂණ කිහිපයක් හමු විය. ක්ලික් කිරීමට පෙර නිල යෙදුම හෝ දුරකථන අංකය මගින් තහවුරු කර ගන්න.</string>
+    <string name="verdict_high_risk_summary">මෙය වංචාවක් හෝ තතුබෑමක් (Phishing) වීමට ඉඩ වැඩිය. සබැඳිය ක්ලික් නොකරන්න; OTP, PIN හෝ කාඩ්පත් විස්තර නොදෙන්න.</string>
+
+    <!-- Risk Analysis Result Screen -->
+    <string name="result_screen_title">අවදානම් වාර්තාව</string>
+    <string name="result_score_label">අවදානම් ලකුණු</string>
+    <string name="result_score_out_of">%1$d / 100</string>
+    <string name="result_links_title">සොයාගත් සබැඳි පෙරදසුන</string>
+    <string name="result_never_auto_opens">ආරක්ෂිත පෙරදසුන පමණි — SafeLink Guard සබැඳි ස්වයංක්‍රීයව විවෘත නොකරයි.</string>
+    <string name="result_no_links">මෙම පණිවිඩයේ වෙබ් සබැඳි හමු නොවීය.</string>
+    <string name="result_domain_label">ගමනාන්ත වෙබ් නාමය:</string>
+    <string name="result_flags_title">හඳුනාගත් අනතුරු ඇඟවීම් (%1$d)</string>
+    <string name="result_no_flags">මෙම පෙළෙහි සැකසහිත ලක්ෂණ හමු නොවීය.</string>
+    <string name="result_matched_label">හමුවූ කොටස:</string>
+    <string name="result_next_steps_title">ඊළඟට කළ යුතු දේ</string>
+    <string name="step_safe_1">පණිවිඩය එවූ අය ඔබ බලාපොරොත්තු වූ නිල ආයතනයදැයි තහවුරු කරන්න.</string>
+    <string name="step_safe_2">පණිවිඩය සාමාන්‍ය එකක් ලෙස පෙනුණත් කිසි විටෙක OTP හෝ PIN අංක බෙදා නොගන්න.</string>
+    <string name="step_suspicious_1">සබැඳිය එකවර ක්ලික් නොකරන්න. නිල යෙදුම විවෘත කර හෝ වෙබ් ලිපිනය ඔබම ටයිප් කර පරීක්ෂා කරන්න.</string>
+    <string name="step_suspicious_2">ඔබගේ බැංකු කාඩ්පතේ හෝ රිසිට්පතේ ඇති නිල දුරකථන අංකයට අමතා විමසන්න.</string>
+    <string name="step_high_risk_1">සබැඳිය ක්ලික් නොකරන්න; එවූ අයට පිළිතුරු නොයවන්න.</string>
+    <string name="step_high_risk_2">පණිවිඩ හරහා එන පිටුවල කිසි විටෙක OTP, PIN, මුරපද හෝ කාඩ් විස්තර ඇතුළත් නොකරන්න.</string>
+    <string name="step_high_risk_3">එවූ අංකය අවහිර (Block) කර, පවුලේ අයටද මේ ගැන දැනුම් දෙන්න.</string>
+    <string name="btn_copy_warning">අනතුරු ඇඟවීම පිටපත් කරන්න</string>
+    <string name="btn_share_warning">අනතුරු ඇඟවීම බෙදාගන්න</string>
+    <string name="copied_warning_toast">අනතුරු ඇඟවීම පිටපත් කළා.</string>
+    <string name="share_warning_template">SafeLink Guard අනතුරු ඇඟවීම (%1$s, ලකුණු %2$d/100): මෙම පණිවිඩය හෝ සබැඳිය ගැන ප්‍රවේශම් වන්න. කිසි විටෙක OTP, PIN හෝ කාඩ් විස්තර නොදෙන්න.\n\nසබැඳි: %3$s</string>
+    <string name="share_chooser_title">පවුලේ අයට අනතුරු ඇඟවීම යවන්න</string>
+
+    <!-- History Screen -->
+    <string name="history_title">පරීක්ෂා ඉතිහාසය</string>
+    <string name="btn_clear_all">සියල්ල මකන්න</string>
+    <string name="filter_all">සියල්ල</string>
+    <string name="filter_high_risk">ඉහළ අවදානම්</string>
+    <string name="filter_suspicious">සැකසහිත</string>
+    <string name="filter_safe">ආරක්ෂිත</string>
+    <string name="history_flags_count">සලකුණු %1$d</string>
+    <string name="history_source_qr">QR</string>
+    <string name="history_source_msg">පණිවිඩය</string>
+    <string name="history_empty_title">තවම පරීක්ෂා වාර්තා නොමැත</string>
+    <string name="history_empty_subtitle">ඔබ පරීක්ෂා කරන පණිවිඩ සහ QR සබැඳි ඔබේ දුරකථනයේ පමණක් ආරක්ෂිතව සුරැකේ.</string>
+    <string name="dialog_clear_title">සියලු ඉතිහාසය මකන්නද?</string>
+    <string name="dialog_clear_message">මෙමගින් දුරකථනයේ සුරැකි සියලු පරීක්ෂා වාර්තා ඉවත් වේ.</string>
+    <string name="dialog_confirm_clear">සියල්ල මකන්න</string>
+    <string name="dialog_cancel">අවලංගු කරන්න</string>
+
+    <!-- Safety Guide & Settings Screen -->
+    <string name="guide_screen_title">ආරක්ෂක මඟපෙන්වීම සහ සැකසුම්</string>
+    <string name="playbook_section_title">සුලභ වංචා හඳුනාගැනීම</string>
+    <string name="playbook_bank_title">බැංකු සහ OTP වංචා</string>
+    <string name="playbook_bank_body">පැය 24 කින් ගිණුම අවහිර වන බව පවසමින් වංචාකරුවන් බැංකු ලෙස පෙනී සිටී. සැබෑ බැංකු කිසි විටෙක සබැඳියක් හරහා OTP, ATM PIN හෝ CVV ඉල්ලන්නේ නැත. සැමවිටම කාඩ්පතේ ඇති නිල අංකයට අමතන්න.</string>
+    <string name="playbook_delivery_title">ව්‍යාජ පාර්සල් සහ රේගු සබැඳි</string>
+    <string name="playbook_delivery_body">ලිපිනය වැරදි බව හෝ කුඩා රේගු ගාස්තුවක් ගෙවන ලෙස පවසන SMS ගැන ප්‍රවේශම් වන්න. එමගින් ඔබේ බැංකු කාඩ් විස්තර සොරා ගනී.</string>
+    <string name="playbook_job_title">WhatsApp රැකියා සහ ක්‍රිප්ටෝ වංචා</string>
+    <string name="playbook_job_body">වීඩියෝවලට Like දමා හෝ Telegram කාර්යයන් කර දිනපතා පහසු මුදල් උපයන්නැයි පවසන නාඳුනන අය මුලින් ලියාපදිංචි මුදලක් ගෙන පසුව අතුරුදහන් වේ.</string>
+    <string name="playbook_qr_title">අනතුරුදායක QR කේත</string>
+    <string name="playbook_qr_body">පොදු පෝස්ටර් හෝ ගෙවීම් ස්ථාන මත අලවා ඇති ව්‍යාජ QR ස්ටිකර් ඔබව ව්‍යාජ පිටුවලට යොමු කළ හැක. විවෘත කිරීමට පෙර වෙබ් ලිපිනය පරීක්ෂා කරන්න.</string>
+
+    <string name="settings_section_title">යෙදුම් සැකසුම්</string>
+    <string name="settings_language_label">පෙරනිමි භාෂාව</string>
+    <string name="settings_theme_label">පෙනුම (තේමාව)</string>
+    <string name="theme_light">ආලෝක (Light)</string>
+    <string name="theme_dark">අඳුරු (Dark)</string>
+    <string name="theme_system">පද්ධතිය අනුව</string>
+
+    <string name="privacy_card_title">පෞද්ගලිකත්වය සුරකින දේශීය ආරක්ෂාව</string>
+    <string name="privacy_card_body">සියලුම පණිවිඩ සහ සබැඳි පරීක්ෂා ඔබගේ දුරකථනය තුළම සිදු වේ. ගිණුමක් හෝ පිවිසීමක් අවශ්‍ය නොවේ, දත්ත වලාකුළට නොයවයි, සහ පසුබිම් SMS කියවීමේ අවසරය ඉල්ලන්නේ නැත.</string>
+</resources>

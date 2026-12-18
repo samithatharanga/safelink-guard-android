@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SafeLink Guard</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_scan">சோதனை</string>
+    <string name="nav_history">வரலாறு</string>
+    <string name="nav_guide">வழிகாட்டி</string>
+
+    <!-- Content Descriptions & Accessibility -->
+    <string name="cd_app_logo">SafeLink Guard சின்னம்</string>
+    <string name="cd_toggle_theme">ஒளி அல்லது இருள் தீமை மாற்றவும்</string>
+    <string name="cd_clear_input">செய்தியை அழிக்கவும்</string>
+    <string name="cd_back">பின்செல்க</string>
+    <string name="cd_delete_scan">பதிவை நீக்கவும்</string>
+    <string name="cd_expand_card">விவரங்களைக் காட்டு அல்லது மறை</string>
+
+    <!-- Home / Quick Scan Screen -->
+    <string name="home_subtitle">SMS, WhatsApp இணைப்புகள் மற்றும் QR குறியீடுகளைத் தட்டும் முன் சரிபார்க்கவும்</string>
+    <string name="input_card_title">சந்தேகத்திற்கிடமான செய்தி அல்லது இணைப்பை ஒட்டவும்</string>
+    <string name="input_placeholder">SMS, WhatsApp/Telegram செய்தி அல்லது இணைய இணைப்பை இங்கே ஒட்டவும்…</string>
+    <string name="btn_paste">ஒட்டு</string>
+    <string name="btn_analyze_risk">ஆபத்தைச் சோதிக்கவும்</string>
+    <string name="samples_section_title">உதாரணத்தைச் சோதிக்கவும்</string>
+    <string name="sample_bank_label">வங்கி OTP மோசடி</string>
+    <string name="sample_courier_label">போலி பார்சல் கட்டணம்</string>
+    <string name="sample_safe_label">பாதுகாப்பான செய்தி</string>
+    <string name="sample_bank_text">அவசரம்: உங்கள் BOC கணக்கு 24 மணி நேரத்தில் முடக்கப்படும். உடனடியாக http://boc-verify-lk.xyz/login சென்று KYC மற்றும் OTP உறுதிப்படுத்தவும்.</string>
+    <string name="sample_courier_text">SL Post: முகவரி முழுமையடையாததால் உங்கள் பார்சல் நிறுத்தப்பட்டுள்ளது. ரூ. 250 சுங்கக் கட்டணம் செலுத்த https://bit.ly/slpost-fee-pay ஐப் பார்க்கவும்.</string>
+    <string name="sample_safe_text">Dialog: உங்கள் மாதாந்திர கட்டணம் ரூ. 1,450.00 தயார். https://www.dialog.lk/myaccount மூலம் பாதுகாப்பாகப் பார்க்கலாம்.</string>
+    <string name="empty_input_warning">முதலில் ஒரு செய்தி அல்லது இணைப்பை உள்ளிடவும்.</string>
+    <string name="clipboard_empty_notice">ஒட்டுவதற்கு உரை எதுவும் இல்லை.</string>
+
+    <!-- QR Code Card & Sheet -->
+    <string name="qr_card_title">QR இணைப்பைச் சோதிக்கவும்</string>
+    <string name="qr_card_subtitle">திறக்காமலேயே QR குறியீடு செல்லும் இடத்தைப் பார்க்கவும்</string>
+    <string name="qr_sheet_title">QR குறியீட்டின் முகவரியைச் சோதிக்கவும்</string>
+    <string name="qr_sheet_subtitle">SafeLink Guard ஒருபோதும் QR இணைப்புகளைத் தானாகத் திறக்காது.</string>
+    <string name="qr_camera_tab">கேமரா</string>
+    <string name="qr_manual_tab">உள்ளிடு / படம்</string>
+    <string name="qr_grant_camera">கேமரா அனுமதி தாருங்கள்</string>
+    <string name="qr_camera_permission_rationale">QR குறியீட்டைப் பாதுகாப்பாகப் பார்த்து இணைப்பைச் சோதிக்க கேமரா அனுமதி தேவை.</string>
+    <string name="qr_camera_unavailable">கேமரா முன்னோட்டம் இங்கே கிடைக்கவில்லை. படத்தைத் தேர்ந்தெடுக்கவும் அல்லது கீழே இணைப்பை உள்ளிடவும்.</string>
+    <string name="qr_pick_image">ஸ்கிரீன்ஷாட்டில் இருந்து QR சோதி</string>
+    <string name="qr_no_code_in_image">இந்தப் படத்தில் QR குறியீடு இல்லை. கீழே இணைப்பை ஒட்டிச் சோதிக்கவும்.</string>
+    <string name="qr_manual_label">QR உரை அல்லது இணைய முகவரி</string>
+    <string name="qr_manual_placeholder">எ.கா: https://pay-verify.xyz/promo</string>
+    <string name="qr_inspect_button">QR இணைப்பைச் சோதி</string>
+
+    <!-- Home Summary Strip -->
+    <string name="summary_total_scanned">சோதித்தவை</string>
+    <string name="summary_threats_caught">அபாயங்கள்</string>
+    <string name="summary_last_scan">கடைசி சோதனை</string>
+    <string name="summary_none">இன்னும் இல்லை</string>
+
+    <!-- Verdicts -->
+    <string name="verdict_safe">பாதுகாப்பானது</string>
+    <string name="verdict_suspicious">சந்தேகத்திற்குரியது</string>
+    <string name="verdict_high_risk">அதிக ஆபத்து</string>
+    <string name="verdict_safe_summary">வெளிப்படையான மோசடி அறிகுறிகள் இல்லை. இருப்பினும் எதிர்பாராத கோரிக்கைகளைக் கவனமாகச் சரிபார்க்கவும்.</string>
+    <string name="verdict_suspicious_summary">சில எச்சரிக்கை அறிகுறிகள் உள்ளன. தட்டும் முன் அதிகாரப்பூர்வ செயலி அல்லது தொலைபேசி மூலம் உறுதிப்படுத்தவும்.</string>
+    <string name="verdict_high_risk_summary">இது மோசடி அல்லது ஃபிஷிங் (Phishing) ஆக இருக்க அதிக வாய்ப்புள்ளது. இணைப்பைத் தட்டாதீர்கள்; OTP, PIN அல்லது அட்டை விவரங்களைப் பகிராதீர்கள்.</string>
+
+    <!-- Risk Analysis Result Screen -->
+    <string name="result_screen_title">ஆபத்து அறிக்கை</string>
+    <string name="result_score_label">ஆபத்து மதிப்பெண்</string>
+    <string name="result_score_out_of">%1$d / 100</string>
+    <string name="result_links_title">கண்டறியப்பட்ட இணைப்பு முன்னோட்டம்</string>
+    <string name="result_never_auto_opens">பாதுகாப்பான முன்னோட்டம் மட்டும் — SafeLink Guard இணைப்புகளைத் தானாகத் திறக்காது.</string>
+    <string name="result_no_links">இந்தச் செய்தியில் இணைய இணைப்புகள் இல்லை.</string>
+    <string name="result_domain_label">செல்லும் இணையதளம்:</string>
+    <string name="result_flags_title">கண்டறியப்பட்ட எச்சரிக்கைகள் (%1$d)</string>
+    <string name="result_no_flags">இந்த உரையில் சந்தேக அறிகுறிகள் எதுவும் இல்லை.</string>
+    <string name="result_matched_label">பொருந்தியது:</string>
+    <string name="result_next_steps_title">அடுத்து செய்ய வேண்டியவை</string>
+    <string name="step_safe_1">அனுப்புநர் நீங்கள் எதிர்பார்க்கும் அதிகாரப்பூர்வ நிறுவனம் தானா என உறுதிப்படுத்தவும்.</string>
+    <string name="step_safe_2">செய்தி சரியாகத் தெரிந்தாலும் OTP அல்லது PIN எண்ணை யாருடனும் பகிராதீர்கள்.</string>
+    <string name="step_suspicious_1">இணைப்பை உடனே தட்டாதீர்கள். அதிகாரப்பூர்வ செயலியைத் திறந்து அல்லது முகவரியை நீங்களே தட்டச்சு செய்து பார்க்கவும்.</string>
+    <string name="step_suspicious_2">உங்கள் வங்கி அட்டை அல்லது ரசீதில் உள்ள அதிகாரப்பூர்வ எண்ணுக்கு அழைத்து உறுதிப்படுத்தவும்.</string>
+    <string name="step_high_risk_1">இணைப்பைத் தட்ட வேண்டாம்; அனுப்புநருக்குப் பதிலளிக்க வேண்டாம்.</string>
+    <string name="step_high_risk_2">செய்தி வழியே வரும் பக்கங்களில் OTP, PIN, கடவுச்சொல் அல்லது அட்டை விவரங்களை ஒருபோதும் உள்ளிடாதீர்கள்.</string>
+    <string name="step_high_risk_3">அனுப்புநரை Block செய்து, குடும்பத்தினரையும் எச்சரிக்கவும்.</string>
+    <string name="btn_copy_warning">எச்சரிக்கையை நகலெடு</string>
+    <string name="btn_share_warning">எச்சரிக்கையைப் பகிர்</string>
+    <string name="copied_warning_toast">எச்சரிக்கை நகலெடுக்கப்பட்டது.</string>
+    <string name="share_warning_template">SafeLink Guard எச்சரிக்கை (%1$s, மதிப்பெண் %2$d/100): இந்தச் செய்தி அல்லது இணைப்பில் கவனமாக இருங்கள். OTP, PIN அல்லது அட்டை விவரங்களைப் பகிராதீர்கள்.\n\nஇணைப்புகள்: %3$s</string>
+    <string name="share_chooser_title">குடும்பத்தினருடன் எச்சரிக்கையைப் பகிரவும்</string>
+
+    <!-- History Screen -->
+    <string name="history_title">சோதனை வரலாறு</string>
+    <string name="btn_clear_all">அனைத்தும் நீக்கு</string>
+    <string name="filter_all">அனைத்தும்</string>
+    <string name="filter_high_risk">அதிக ஆபத்து</string>
+    <string name="filter_suspicious">சந்தேகமானவை</string>
+    <string name="filter_safe">பாதுகாப்பானவை</string>
+    <string name="history_flags_count">%1$d அறிகுறிகள்</string>
+    <string name="history_source_qr">QR</string>
+    <string name="history_source_msg">செய்தி</string>
+    <string name="history_empty_title">இன்னும் சோதனைப் பதிவுகள் இல்லை</string>
+    <string name="history_empty_subtitle">நீங்கள் சோதிக்கும் செய்திகளும் QR இணைப்புகளும் உங்கள் தொலைபேசியில் மட்டுமே பாதுகாப்பாகச் சேமிக்கப்படும்.</string>
+    <string name="dialog_clear_title">அனைத்து வரலாற்றையும் நீக்கவா?</string>
+    <string name="dialog_clear_message">இது உங்கள் தொலைபேசியில் சேமிக்கப்பட்ட அனைத்து பதிவுகளையும் நீக்கும்.</string>
+    <string name="dialog_confirm_clear">அனைத்தும் நீக்கு</string>
+    <string name="dialog_cancel">ரத்து செய்</string>
+
+    <!-- Safety Guide & Settings Screen -->
+    <string name="guide_screen_title">பாதுகாப்பு வழிகாட்டி &amp; அமைப்புகள்</string>
+    <string name="playbook_section_title">பொதுவான மோசடி வழிகாட்டி</string>
+    <string name="playbook_bank_title">வங்கி &amp; OTP மோசடிகள்</string>
+    <string name="playbook_bank_body">24 மணி நேரத்தில் கணக்கு முடக்கப்படும் என வங்கி போல நடித்து ஏமாற்றுகிறார்கள். உண்மையான வங்கிகள் இணைப்பு மூலம் OTP, ATM PIN அல்லது CVV கேட்காது. எப்போதும் அட்டையில் உள்ள எண்ணுக்கு அழைக்கவும்.</string>
+    <string name="playbook_delivery_title">போலி பார்சல் &amp; சுங்க இணைப்புகள்</string>
+    <string name="playbook_delivery_body">முகவரி இல்லை அல்லது சிறிய சுங்கக் கட்டணம் செலுத்த வேண்டும் என்ற SMS களில் கவனமாக இருங்கள். இவை உங்கள் அட்டை விவரங்களைத் திருட முயற்சிக்கின்றன.</string>
+    <string name="playbook_job_title">WhatsApp வேலை &amp; கிரிப்டோ மோசடிகள்</string>
+    <string name="playbook_job_body">வீடியோக்களுக்கு Like போட்டு அல்லது Telegram பணிகள் மூலம் தினசரி பணம் சம்பாதிக்கலாம் எனக் கூறி முன்பணம் பெற்று ஏமாற்றுவார்கள்.</string>
+    <string name="playbook_qr_title">ஆபத்தான QR குறியீடுகள்</string>
+    <string name="playbook_qr_body">பொது சுவரொட்டிகள் அல்லது கடைகளில் ஒட்டப்படும் போலி QR ஸ்டிக்கர்கள் போலி பக்கங்களுக்கு அழைத்துச் செல்லும். திறப்பதற்கு முன் இணையதளத்தைச் சரிபார்க்கவும்.</string>
+
+    <string name="settings_section_title">செயலி அமைப்புகள்</string>
+    <string name="settings_language_label">முதன்மை மொழி</string>
+    <string name="settings_theme_label">தோற்றம்</string>
+    <string name="theme_light">ஒளி (Light)</string>
+    <string name="theme_dark">இருள் (Dark)</string>
+    <string name="theme_system">கணினி முறை</string>
+
+    <string name="privacy_card_title">தனியுரிமை காக்கும் சாதனப் பாதுகாப்பு</string>
+    <string name="privacy_card_body">அனைத்து செய்தி மற்றும் இணைப்பு சோதனைகளும் உங்கள் தொலைபேசியிலேயே இயங்குகின்றன. கணக்கு அல்லது உள்நுழைவு தேவையில்லை, தகவல்கள் கிளவுடிற்கு அனுப்பப்படாது, மற்றும் பின்னணி SMS அனுமதி கேட்கப்படுவதில்லை.</string>
+</resources>

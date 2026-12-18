@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <!-- Rounded soft-green badge (#1B8E5A -> #157A4F) -->
+    <path android:pathData="M11,2 H37 A9,9 0 0,1 46,11 V37 A9,9 0 0,1 37,46 H11 A9,9 0 0,1 2,37 V11 A9,9 0 0,1 11,2 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="24"
+                android:endY="46"
+                android:startX="24"
+                android:startY="2"
+                android:type="linear">
+                <item
+                    android:color="#1B8E5A"
+                    android:offset="0.0" />
+                <item
+                    android:color="#157A4F"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Crisp white shield outline -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M24,9.5 L35.5,14 V23.5 C35.5,30.8 30.5,36.2 24,38.5 C17.5,36.2 12.5,30.8 12.5,23.5 V14 Z"
+        android:strokeWidth="2.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Chain-link left capsule -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M21.5,19.2 H19.4 A1.9,1.9 0 0,0 19.4,23 H21.5"
+        android:strokeWidth="2.0"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Chain-link right capsule -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M26.5,19.2 H28.6 A1.9,1.9 0 0,1 28.6,23 H26.5"
+        android:strokeWidth="2.0"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Chain-link center bar -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M21.8,21.1 H26.2"
+        android:strokeWidth="2.0"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+
+    <!-- Small verification checkmark -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M20.2,28.8 L22.8,31.4 L28.0,26.2"
+        android:strokeWidth="2.2"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SafeLink Guard</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_scan">Scan</string>
+    <string name="nav_history">History</string>
+    <string name="nav_guide">Guide</string>
+
+    <!-- Content Descriptions & Accessibility -->
+    <string name="cd_app_logo">SafeLink Guard logo</string>
+    <string name="cd_toggle_theme">Switch light or dark theme</string>
+    <string name="cd_clear_input">Clear message</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_delete_scan">Delete scan record</string>
+    <string name="cd_expand_card">Toggle details</string>
+
+    <!-- Home / Quick Scan Screen -->
+    <string name="home_subtitle">Check SMS, WhatsApp links &amp; QR codes before tapping</string>
+    <string name="input_card_title">Paste suspicious message or link</string>
+    <string name="input_placeholder">Paste an SMS, WhatsApp/Telegram message, or website link here…</string>
+    <string name="btn_paste">Paste</string>
+    <string name="btn_analyze_risk">Analyze Risk</string>
+    <string name="samples_section_title">Try an example</string>
+    <string name="sample_bank_label">Bank OTP Scam</string>
+    <string name="sample_courier_label">Fake Courier Fee</string>
+    <string name="sample_safe_label">Safe Official SMS</string>
+    <string name="sample_bank_text">URGENT: Your BOC account will be blocked within 24 hours. Update KYC and verify your OTP immediately at http://boc-verify-lk.xyz/login</string>
+    <string name="sample_courier_text">SL Post: Your parcel is held at warehouse due to incomplete address. Pay Rs. 250 customs fee to reschedule delivery: https://bit.ly/slpost-fee-pay</string>
+    <string name="sample_safe_text">Dialog: Your monthly bill of Rs. 1,450.00 is ready. You can review your statement safely on https://www.dialog.lk/myaccount</string>
+    <string name="empty_input_warning">Please paste or type a message or link first.</string>
+    <string name="clipboard_empty_notice">Clipboard is empty.</string>
+
+    <!-- QR Code Card & Sheet -->
+    <string name="qr_card_title">Inspect QR Link</string>
+    <string name="qr_card_subtitle">Check where a QR code goes without opening it</string>
+    <string name="qr_sheet_title">Inspect QR Code Destination</string>
+    <string name="qr_sheet_subtitle">SafeLink Guard never opens QR links automatically.</string>
+    <string name="qr_camera_tab">Camera</string>
+    <string name="qr_manual_tab">Enter / Image</string>
+    <string name="qr_grant_camera">Allow Camera</string>
+    <string name="qr_camera_permission_rationale">Camera permission lets you point at a QR code to inspect its link safely.</string>
+    <string name="qr_camera_unavailable">Camera preview is unavailable here. Use the image picker or paste the QR text below.</string>
+    <string name="qr_pick_image">Scan QR from Screenshot</string>
+    <string name="qr_no_code_in_image">No QR code found in that image. Try pasting the link below.</string>
+    <string name="qr_manual_label">QR text or URL fallback</string>
+    <string name="qr_manual_placeholder">e.g. https://pay-verify.xyz/promo</string>
+    <string name="qr_inspect_button">Inspect QR Link</string>
+
+    <!-- Home Summary Strip -->
+    <string name="summary_total_scanned">Scanned</string>
+    <string name="summary_threats_caught">Threats</string>
+    <string name="summary_last_scan">Last Scan</string>
+    <string name="summary_none">None yet</string>
+
+    <!-- Verdicts -->
+    <string name="verdict_safe">SAFE</string>
+    <string name="verdict_suspicious">SUSPICIOUS</string>
+    <string name="verdict_high_risk">HIGH RISK</string>
+    <string name="verdict_safe_summary">No obvious scam patterns found, though always double-check unexpected requests.</string>
+    <string name="verdict_suspicious_summary">Some warning signs were detected. Verify directly via the official app or phone number before tapping.</string>
+    <string name="verdict_high_risk_summary">Strong signs of phishing or scam activity. Do NOT tap the link or share any OTP, PIN, or payment details.</string>
+
+    <!-- Risk Analysis Result Screen -->
+    <string name="result_screen_title">Risk Report</string>
+    <string name="result_score_label">Risk Score</string>
+    <string name="result_score_out_of">%1$d / 100</string>
+    <string name="result_links_title">Extracted Link Preview</string>
+    <string name="result_never_auto_opens">Safe preview only — SafeLink Guard never auto-opens scanned links.</string>
+    <string name="result_no_links">No web links detected in this message.</string>
+    <string name="result_domain_label">Destination Domain:</string>
+    <string name="result_flags_title">Detected Red Flags (%1$d)</string>
+    <string name="result_no_flags">No suspicious patterns detected in this text.</string>
+    <string name="result_matched_label">Matched:</string>
+    <string name="result_next_steps_title">Recommended Next Steps</string>
+    <string name="step_safe_1">Confirm the sender matches the official company or contact you expect.</string>
+    <string name="step_safe_2">Never share an OTP or PIN even if a message appears legitimate.</string>
+    <string name="step_suspicious_1">Do not tap the link right away. Open the official app or type the website address yourself.</string>
+    <string name="step_suspicious_2">Call the bank or courier using the official number on the back of your card or receipt.</string>
+    <string name="step_high_risk_1">Do NOT tap the link, scan again, or reply to the sender.</string>
+    <string name="step_high_risk_2">Never enter OTPs, bank PINs, passwords, or card details on pages reached from messages.</string>
+    <string name="step_high_risk_3">Block the sender and warn family members so they do not fall for the same message.</string>
+    <string name="btn_copy_warning">Copy Warning</string>
+    <string name="btn_share_warning">Share Warning</string>
+    <string name="copied_warning_toast">Warning copied to clipboard.</string>
+    <string name="share_warning_template">SafeLink Guard Alert (%1$s, Score %2$d/100): Please be careful with this message or link. Never share OTP, PIN, or card details.\n\nLink(s): %3$s</string>
+    <string name="share_chooser_title">Share warning with family</string>
+
+    <!-- History Screen -->
+    <string name="history_title">Scan History</string>
+    <string name="btn_clear_all">Clear All</string>
+    <string name="filter_all">All</string>
+    <string name="filter_high_risk">High Risk</string>
+    <string name="filter_suspicious">Suspicious</string>
+    <string name="filter_safe">Safe</string>
+    <string name="history_flags_count">%1$d flags</string>
+    <string name="history_source_qr">QR</string>
+    <string name="history_source_msg">Message</string>
+    <string name="history_empty_title">No scans saved yet</string>
+    <string name="history_empty_subtitle">Messages and QR links you check will appear here privately on your device.</string>
+    <string name="dialog_clear_title">Clear all scan history?</string>
+    <string name="dialog_clear_message">This removes all saved scan records from this device.</string>
+    <string name="dialog_confirm_clear">Clear All</string>
+    <string name="dialog_cancel">Cancel</string>
+
+    <!-- Safety Guide & Settings Screen -->
+    <string name="guide_screen_title">Safety Guide &amp; Settings</string>
+    <string name="playbook_section_title">Common Scam Playbook</string>
+    <string name="playbook_bank_title">Bank &amp; OTP Scams</string>
+    <string name="playbook_bank_body">Scammers pretend to be your bank saying your account will be blocked in 24 hours. Real banks never send a link asking for your OTP, ATM PIN, or card CVV. Always call the number on your bank card.</string>
+    <string name="playbook_delivery_title">Fake Delivery &amp; Customs Links</string>
+    <string name="playbook_delivery_body">Watch out for SMS claiming a parcel is stuck due to a missing address or small customs fee. They ask for a card payment to steal your card details.</string>
+    <string name="playbook_job_title">WhatsApp Job &amp; Crypto Scams</string>
+    <string name="playbook_job_body">Strangers offering easy daily pay for liking videos or Telegram tasks often ask for a deposit or registration fee before disappearing with your money.</string>
+    <string name="playbook_qr_title">Malicious QR Codes</string>
+    <string name="playbook_qr_body">Stickers placed over public posters or payment stands can send you to fake login pages. Always inspect the destination domain before opening any QR code.</string>
+
+    <string name="settings_section_title">App Preferences</string>
+    <string name="settings_language_label">Default Language</string>
+    <string name="settings_theme_label">Appearance</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_system">System</string>
+
+    <string name="privacy_card_title">Privacy-First On-Device Protection</string>
+    <string name="privacy_card_body">All message and link checks run locally on your phone. SafeLink Guard requires no account or login, never uploads your messages to the cloud, and never asks for background SMS reading permission.</string>
+</resources>

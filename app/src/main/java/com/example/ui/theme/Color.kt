@@ -1,0 +1,43 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Light Mode Tokens (WhatsApp-inspired soft sage & green)
+val LightBackground = Color(0xFFF4F7F5)
+val LightSurface = Color(0xFFFFFFFF)
+val LightSurfaceVariant = Color(0xFFEDF3EF)
+val LightBorder = Color(0xFFE1EAE4)
+val LightPrimary = Color(0xFF1B8E5A)
+val LightOnPrimary = Color(0xFFFFFFFF)
+val LightPrimaryContainer = Color(0xFFDCF5E6)
+val LightOnPrimaryContainer = Color(0xFF0F5132)
+val LightPrimaryText = Color(0xFF16241E)
+val LightSecondaryText = Color(0xFF52645B)
+
+// Soft Dark Mode Tokens (Calm dark slate-teal, never pitch black)
+val DarkBackground = Color(0xFF111B21)
+val DarkSurface = Color(0xFF1D2A31)
+val DarkSurfaceVariant = Color(0xFF23323B)
+val DarkBorder = Color(0xFF2B3B43)
+val DarkPrimary = Color(0xFF35C282)
+val DarkOnPrimary = Color(0xFF082E1E)
+val DarkPrimaryContainer = Color(0xFF163B2D)
+val DarkOnPrimaryContainer = Color(0xFFBCEFD4)
+val DarkPrimaryText = Color(0xFFE9EDEF)
+val DarkSecondaryText = Color(0xFF96A7AE)
+
+// Semantic Verdict Tokens (Light)
+val LightSafeText = Color(0xFF157A4F)
+val LightSafeContainer = Color(0xFFDCF5E6)
+val LightSuspiciousText = Color(0xFFA66308)
+val LightSuspiciousContainer = Color(0xFFFEF2DC)
+val LightHighRiskText = Color(0xFFB83232)
+val LightHighRiskContainer = Color(0xFFFDE8E8)
+
+// Semantic Verdict Tokens (Dark)
+val DarkSafeText = Color(0xFF45D08E)
+val DarkSafeContainer = Color(0xFF143B2E)
+val DarkSuspiciousText = Color(0xFFF5B94C)
+val DarkSuspiciousContainer = Color(0xFF3D2E14)
+val DarkHighRiskText = Color(0xFFF27474)
+val DarkHighRiskContainer = Color(0xFF3E1D21)
