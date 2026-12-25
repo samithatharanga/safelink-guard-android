@@ -122,6 +122,48 @@
     <string name="theme_dark">Dark</string>
     <string name="theme_system">System</string>
 
-    <string name="privacy_card_title">Privacy-First On-Device Protection</string>
-    <string name="privacy_card_body">All message and link checks run locally on your phone. SafeLink Guard requires no account or login, never uploads your messages to the cloud, and never asks for background SMS reading permission.</string>
+    <string name="privacy_card_title">Privacy-First Hybrid Protection</string>
+    <string name="privacy_card_body">All standard message, link, and QR scans run strictly offline on your device with zero login and no background SMS permission. Optional AI Deep Scans (5/month) only send the snippet you explicitly approve over encrypted HTTPS.</string>
+    <string name="disclaimer_card_title">Decision-Support Notice</string>
+    <string name="disclaimer_card_body">Automated local rules and optional AI checks are decision-support tools. They cannot guarantee detection of every new scam—always verify unexpected financial requests directly with your bank or sender.</string>
+
+    <!-- Hybrid AI Deep Scan -->
+    <string name="ai_card_title">AI Deep Scan (Optional)</string>
+    <string name="ai_card_subtitle">Get a second opinion on tricky wording using 5 free monthly cloud checks</string>
+    <string name="ai_quota_badge">%1$d / %2$d left this month</string>
+    <string name="ai_reset_at_label">Resets: %1$s</string>
+    <string name="btn_run_ai_deep_scan">Run AI Deep Scan</string>
+    <string name="ai_scanning_progress">Running encrypted AI check…</string>
+    <string name="ai_result_verdict_label">AI Verdict:</string>
+    <string name="ai_result_score_label">AI Score: %1$d / 100</string>
+    <string name="ai_reasons_title">AI Key Reasons</string>
+    <string name="ai_advice_title">AI Safety Advice</string>
+    <string name="ai_conservative_override_note">Local security rules kept the stricter verdict because deterministic link or phishing indicators were detected.</string>
+    <string name="ai_combined_verdict_label">Combined Verdict</string>
+
+    <!-- Consent & Sensitive Digit Pre-Check Dialog -->
+    <string name="ai_consent_title">Send for AI Deep Scan?</string>
+    <string name="ai_consent_body">Only the message text you approve will be sent over encrypted HTTPS to the SafeLink Guard analysis proxy. Do NOT send real OTPs, passwords, NIC numbers, or bank account numbers.</string>
+    <string name="ai_sensitive_warning_title">Possible OTP, PIN, or Account Digits Detected</string>
+    <string name="ai_sensitive_warning_body">This text appears to contain numeric codes, card/account numbers, or ID digits. We strongly recommend hiding those digits before sending.</string>
+    <string name="btn_redact_and_send">Redact Digits &amp; Send</string>
+    <string name="btn_send_securely">Send Securely</string>
+    <string name="btn_send_without_redacting">Send Anyway</string>
+
+    <!-- AI Error & Fallback States -->
+    <string name="ai_error_not_configured">AI Deep Scan is not configured in this build. Full unlimited local protection remains active.</string>
+    <string name="ai_error_input_too_long">Message exceeds 2,000 characters. Shorten the message to run an AI Deep Scan.</string>
+    <string name="ai_error_quota_exhausted">Monthly AI Deep Scan limit reached (0/5 left). Unlimited local scanning stays active.</string>
+    <string name="ai_error_rate_limited">Too many requests right now. Please wait a moment and try again.</string>
+    <string name="ai_error_service_unavailable">AI Deep Scan is temporarily unavailable. Please try again later.</string>
+    <string name="ai_error_bad_request">This message could not be processed by AI Deep Scan.</string>
+    <string name="ai_error_timeout">AI Deep Scan timed out. Check your connection and try again.</string>
+    <string name="ai_error_offline">No internet connection. Your local offline scan report is still available.</string>
+    <string name="ai_error_invalid_response">Received an unexpected response from the AI service. Please try again.</string>
+
+    <!-- Debug Preview Controls -->
+    <string name="ai_debug_preview_label">Debug Preview Mode</string>
+    <string name="ai_debug_preview_off">Unconfigured</string>
+    <string name="ai_debug_preview_success">Simulate AI</string>
+    <string name="ai_debug_preview_quota">Simulate 429</string>
 </resources>

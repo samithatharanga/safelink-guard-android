@@ -122,6 +122,48 @@
     <string name="theme_dark">අඳුරු (Dark)</string>
     <string name="theme_system">පද්ධතිය අනුව</string>
 
-    <string name="privacy_card_title">පෞද්ගලිකත්වය සුරකින දේශීය ආරක්ෂාව</string>
-    <string name="privacy_card_body">සියලුම පණිවිඩ සහ සබැඳි පරීක්ෂා ඔබගේ දුරකථනය තුළම සිදු වේ. ගිණුමක් හෝ පිවිසීමක් අවශ්‍ය නොවේ, දත්ත වලාකුළට නොයවයි, සහ පසුබිම් SMS කියවීමේ අවසරය ඉල්ලන්නේ නැත.</string>
+    <string name="privacy_card_title">පෞද්ගලිකත්වය සුරකින දෙමුහුන් ආරක්ෂාව</string>
+    <string name="privacy_card_body">සියලුම සාමාන්‍ය පණිවිඩ, සබැඳි සහ QR පරීක්ෂා ඔබගේ දුරකථනයේම නොබැඳිව (Offline) සිදු වේ. පිවිසීමක් හෝ පසුබිම් SMS අවසරයක් අවශ්‍ය නොවේ. විකල්ප AI ගැඹුරු පරීක්ෂාවේදී (මසකට 5) ඔබ අනුමත කරන පෙළ පමණක් ආරක්ෂිත HTTPS මගින් යවනු ලැබේ.</string>
+    <string name="disclaimer_card_title">වැදගත් දැනුම්දීම</string>
+    <string name="disclaimer_card_body">ස්වයංක්‍රීය දේශීය නීති සහ විකල්ප AI පරීක්ෂා තීරණ ගැනීමට උපකාරී වන මෙවලම් පමණි. සෑම නව වංචාවක්ම හඳුනා ගැනීමට 100% සහතික විය නොහැක—සැකසහිත මූල්‍ය ඉල්ලීම් සැමවිටම බැංකුවෙන් සෘජුවම තහවුරු කරන්න.</string>
+
+    <!-- Hybrid AI Deep Scan -->
+    <string name="ai_card_title">AI ගැඹුරු පරීක්ෂාව (විකල්ප)</string>
+    <string name="ai_card_subtitle">සැකසහිත වචන ගැන මසකට නොමිලේ AI පරීක්ෂා 5 ක් මගින් අමතර අදහසක් ලබාගන්න</string>
+    <string name="ai_quota_badge">මෙම මස ඉතිරි %1$d / %2$d</string>
+    <string name="ai_reset_at_label">අලුත් වන දිනය: %1$s</string>
+    <string name="btn_run_ai_deep_scan">AI ගැඹුරු පරීක්ෂාව අරඹන්න</string>
+    <string name="ai_scanning_progress">ආරක්ෂිත AI පරීක්ෂාව සිදු වේ…</string>
+    <string name="ai_result_verdict_label">AI නිගමනය:</string>
+    <string name="ai_result_score_label">AI ලකුණු: %1$d / 100</string>
+    <string name="ai_reasons_title">AI ප්‍රධාන හේතු</string>
+    <string name="ai_advice_title">AI ආරක්ෂක උපදෙස්</string>
+    <string name="ai_conservative_override_note">පැහැදිලි වංචනික සබැඳි සලකුණු හමු වූ බැවින් දේශීය ආරක්ෂක නීති මගින් වඩාත් දැඩි නිගමනය පවත්වා ගන්නා ලදී.</string>
+    <string name="ai_combined_verdict_label">ඒකාබද්ධ නිගමනය</string>
+
+    <!-- Consent & Sensitive Digit Pre-Check Dialog -->
+    <string name="ai_consent_title">AI ගැඹුරු පරීක්ෂාවට යවන්නද?</string>
+    <string name="ai_consent_body">ඔබ අනුමත කරන පණිවිඩ පෙළ පමණක් සංකේතනය කළ HTTPS මගින් SafeLink Guard විශ්ලේෂණ සේවාවට යවනු ලැබේ. සැබෑ OTP, මුරපද, ජාතික හැඳුනුම්පත් හෝ බැංකු ගිණුම් අංක කිසි විටෙක නොයවන්න.</string>
+    <string name="ai_sensitive_warning_title">OTP, PIN හෝ ගිණුම් අංක තිබිය හැක</string>
+    <string name="ai_sensitive_warning_body">මෙම පෙළෙහි රහස්‍ය අංක, කාඩ්පත් අංක හෝ හැඳුනුම්පත් අංක අඩංගු විය හැක. යැවීමට පෙර එම ඉලක්කම් සැඟවීමට අපි නිර්දේශ කරමු.</string>
+    <string name="btn_redact_and_send">ඉලක්කම් සඟවා යවන්න</string>
+    <string name="btn_send_securely">ආරක්ෂිතව යවන්න</string>
+    <string name="btn_send_without_redacting">එලෙසම යවන්න</string>
+
+    <!-- AI Error & Fallback States -->
+    <string name="ai_error_not_configured">මෙම ගොඩනැගීමේ AI ගැඹුරු පරීක්ෂාව සකසා නැත. සම්පූර්ණ අසීමිත දේශීය ආරක්ෂාව ක්‍රියාත්මක වේ.</string>
+    <string name="ai_error_input_too_long">පණිවිඩය අකුරු 2,000 ඉක්මවයි. AI පරීක්ෂාව සඳහා පණිවිඩය කෙටි කරන්න.</string>
+    <string name="ai_error_quota_exhausted">මෙම මස AI ගැඹුරු පරීක්ෂා සීමාව අවසන් (0/5 ඉතිරි). අසීමිත දේශීය පරීක්ෂාව තවමත් ක්‍රියාත්මකයි.</string>
+    <string name="ai_error_rate_limited">දැනට ඉල්ලීම් වැඩිය. මොහොතක් රැඳී නැවත උත්සාහ කරන්න.</string>
+    <string name="ai_error_service_unavailable">AI ගැඹුරු පරීක්ෂාව තාවකාලිකව ලබා ගත නොහැක. පසුව නැවත උත්සාහ කරන්න.</string>
+    <string name="ai_error_bad_request">මෙම පණිවිඩය AI ගැඹුරු පරීක්ෂාවෙන් සැකසිය නොහැකි විය.</string>
+    <string name="ai_error_timeout">AI ගැඹුරු පරීක්ෂාව සඳහා කාලය ඉක්මවීය. අන්තර්ජාල සබඳතාව පරීක්ෂා කර නැවත උත්සාහ කරන්න.</string>
+    <string name="ai_error_offline">අන්තර්ජාල සබඳතාව නොමැත. ඔබේ දේශීය නොබැඳි වාර්තාව තවමත් ලබා ගත හැක.</string>
+    <string name="ai_error_invalid_response">AI සේවාවෙන් අනපේක්ෂිත ප්‍රතිචාරයක් ලැබුණි. නැවත උත්සාහ කරන්න.</string>
+
+    <!-- Debug Preview Controls -->
+    <string name="ai_debug_preview_label">Debug පෙරදසුන් ප්‍රකාරය</string>
+    <string name="ai_debug_preview_off">සකසා නැත</string>
+    <string name="ai_debug_preview_success">AI අනුකරණය</string>
+    <string name="ai_debug_preview_quota">429 සීමාව</string>
 </resources>

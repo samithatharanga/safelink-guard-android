@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+.dev.vars
+wrangler.toml
+!wrangler.toml.example
+node_modules/
+dist/
+.wrangler/
+coverage/
+*.log

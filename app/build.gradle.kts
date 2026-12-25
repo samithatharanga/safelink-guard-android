@@ -19,6 +19,13 @@ android {
     versionCode = 1
     versionName = "1.0"
 
+    val rawProxyUrl =
+      (project.findProperty("AI_PROXY_BASE_URL") as? String)
+        ?: System.getenv("AI_PROXY_BASE_URL")
+        ?: ""
+    val safeProxyUrl = rawProxyUrl.trim().replace("\\", "\\\\").replace("\"", "\\\"")
+    buildConfigField("String", "AI_PROXY_BASE_URL", "\"$safeProxyUrl\"")
+
     testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
   }
 
@@ -113,8 +120,8 @@ dependencies {
   implementation(libs.kotlinx.coroutines.android)
   implementation(libs.kotlinx.coroutines.core)
   // implementation(libs.logging.interceptor)
-  // implementation(libs.moshi.kotlin)
-  // implementation(libs.okhttp)
+  implementation(libs.moshi.kotlin)
+  implementation(libs.okhttp)
   // implementation(libs.play.services.location)
   // implementation(libs.retrofit)
   implementation(libs.zxing.core)

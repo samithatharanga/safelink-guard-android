@@ -74,19 +74,25 @@ data class ScanRecord(
 )
 
 /**
- * Decoupled interface for optional future cloud/on-device AI explanation enrichment.
- * Core MVP runs 100% locally with zero network or API key requirements.
+ * Decoupled interface for optional, user-consented AI Deep Scan proxy analysis.
+ * Core local RiskAnalyzer remains unlimited and offline by default.
  */
 interface AiExplanationProvider {
-    suspend fun generateAdditionalGuidance(
-        result: RiskAnalysisResult,
-        language: AppLanguage
-    ): String?
+    val isConfigured: Boolean
+
+    suspend fun analyzeDeepScan(
+        localResult: RiskAnalysisResult,
+        language: AppLanguage,
+        overrideMessageText: String? = null
+    ): AiDeepScanOutcome
 }
 
 class NoOpAiExplanationProvider : AiExplanationProvider {
-    override suspend fun generateAdditionalGuidance(
-        result: RiskAnalysisResult,
-        language: AppLanguage
-    ): String? = null
+    override val isConfigured: Boolean = false
+
+    override suspend fun analyzeDeepScan(
+        localResult: RiskAnalysisResult,
+        language: AppLanguage,
+        overrideMessageText: String?
+    ): AiDeepScanOutcome = AiDeepScanOutcome.Failure(AiDeepScanError.NotConfigured)
 }

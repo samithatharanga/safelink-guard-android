@@ -13,6 +13,7 @@ import androidx.core.view.WindowCompat
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.data.local.SafeLinkDatabase
+import com.example.data.preferences.EncryptedInstallTokenStore
 import com.example.data.preferences.UserPreferencesRepository
 import com.example.data.repository.ScanHistoryRepository
 import com.example.domain.AppThemeMode
@@ -28,11 +29,13 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
 
         val preferencesRepository = UserPreferencesRepository(applicationContext)
+        val installTokenStore = EncryptedInstallTokenStore(applicationContext)
         val database = SafeLinkDatabase.getInstance(applicationContext)
         val historyRepository = ScanHistoryRepository(database.scanHistoryDao())
         val viewModelFactory = SafeLinkViewModelFactory(
             preferencesRepository = preferencesRepository,
-            historyRepository = historyRepository
+            historyRepository = historyRepository,
+            installTokenStore = installTokenStore
         )
 
         setContent {

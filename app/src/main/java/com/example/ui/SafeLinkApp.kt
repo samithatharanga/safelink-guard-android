@@ -186,7 +186,12 @@ fun SafeLinkApp(
                     ResultScreen(
                         result = activeResult,
                         language = uiState.language,
+                        uiState = uiState,
                         onSelectLanguage = viewModel::setLanguage,
+                        onRequestAiDeepScan = viewModel::requestAiDeepScan,
+                        onConfirmAiDeepScan = viewModel::confirmAiDeepScan,
+                        onDismissAiConsent = viewModel::dismissAiConsentDialog,
+                        onSelectDebugPreviewMode = viewModel::setDebugPreviewMode,
                         onBack = { navController.popBackStack() }
                     )
                 } else {

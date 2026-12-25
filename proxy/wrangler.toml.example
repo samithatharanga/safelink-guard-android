@@ -1,0 +1,22 @@
+name = "safelink-guard-proxy"
+main = "src/worker.ts"
+compatibility_date = "2026-01-01"
+
+# Copy to wrangler.toml (gitignored) and adjust non-secret vars.
+# Set secrets separately using:
+#   npx wrangler secret put AI_API_KEY
+#   npx wrangler secret put TOKEN_HASH_PEPPER
+
+[vars]
+AI_MODEL_NAME = "gemini-2.5-flash-lite"
+AI_API_BASE_URL = "https://generativelanguage.googleapis.com/v1beta"
+GLOBAL_MONTHLY_CALL_CAP = "5000"
+ALLOWED_ORIGINS = ""
+
+[[durable_objects.bindings]]
+name = "QUOTA_DO"
+class_name = "QuotaCoordinatorDurableObject"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["QuotaCoordinatorDurableObject"]

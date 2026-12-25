@@ -122,6 +122,48 @@
     <string name="theme_dark">இருள் (Dark)</string>
     <string name="theme_system">கணினி முறை</string>
 
-    <string name="privacy_card_title">தனியுரிமை காக்கும் சாதனப் பாதுகாப்பு</string>
-    <string name="privacy_card_body">அனைத்து செய்தி மற்றும் இணைப்பு சோதனைகளும் உங்கள் தொலைபேசியிலேயே இயங்குகின்றன. கணக்கு அல்லது உள்நுழைவு தேவையில்லை, தகவல்கள் கிளவுடிற்கு அனுப்பப்படாது, மற்றும் பின்னணி SMS அனுமதி கேட்கப்படுவதில்லை.</string>
+    <string name="privacy_card_title">தனியுரிமை காக்கும் கலப்பின பாதுகாப்பு</string>
+    <string name="privacy_card_body">அனைத்து வழக்கமான செய்தி, இணைப்பு மற்றும் QR சோதனைகளும் உங்கள் தொலைபேசியிலேயே இணையம் இன்றி இயங்கும். உள்நுழைவோ பின்னணி SMS அனுமதியோ தேவையில்லை. விருப்ப AI ஆழ்ந்த சோதனையில் (மாதம் 5) நீங்கள் அனுமதிக்கும் உரை மட்டுமே பாதுகாப்பான HTTPS வழியாக அனுப்பப்படும்.</string>
+    <string name="disclaimer_card_title">முக்கிய அறிவிப்பு</string>
+    <string name="disclaimer_card_body">தானியங்கி உள்ளூர் விதிகளும் விருப்ப AI சோதனைகளும் முடிவு எடுக்க உதவும் கருவிகள் மட்டுமே. எல்லா புதிய மோசடிகளையும் 100% கண்டறியும் என உறுதியளிக்க முடியாது—எதிர்பாராத நிதி கோரிக்கைகளை நேரடியாக வங்கியில் உறுதிப்படுத்தவும்.</string>
+
+    <!-- Hybrid AI Deep Scan -->
+    <string name="ai_card_title">AI ஆழ்ந்த சோதனை (விருப்பம்)</string>
+    <string name="ai_card_subtitle">சந்தேகமான வாசகங்களை மாதத்திற்கு 5 இலவச AI சோதனைகள் மூலம் கூடுதலாகச் சரிபார்க்கவும்</string>
+    <string name="ai_quota_badge">இந்த மாதம் மீதம் %1$d / %2$d</string>
+    <string name="ai_reset_at_label">புதுப்பிப்பு: %1$s</string>
+    <string name="btn_run_ai_deep_scan">AI ஆழ்ந்த சோதனையை இயக்கு</string>
+    <string name="ai_scanning_progress">பாதுகாப்பான AI சோதனை நடைபெறுகிறது…</string>
+    <string name="ai_result_verdict_label">AI தீர்ப்பு:</string>
+    <string name="ai_result_score_label">AI மதிப்பெண்: %1$d / 100</string>
+    <string name="ai_reasons_title">AI முக்கிய காரணங்கள்</string>
+    <string name="ai_advice_title">AI பாதுகாப்பு ஆலோசனை</string>
+    <string name="ai_conservative_override_note">உறுதியான மோசடி இணைப்பு அறிகுறிகள் உள்ளதால் உள்ளூர் பாதுகாப்பு விதிகள் கடுமையான தீர்ப்பைத் தக்கவைத்தன.</string>
+    <string name="ai_combined_verdict_label">ஒருங்கிணைந்த தீர்ப்பு</string>
+
+    <!-- Consent & Sensitive Digit Pre-Check Dialog -->
+    <string name="ai_consent_title">AI ஆழ்ந்த சோதனைக்கு அனுப்பவா?</string>
+    <string name="ai_consent_body">நீங்கள் அனுமதிக்கும் செய்தி உரை மட்டுமே குறியாக்கப்பட்ட HTTPS வழியாக SafeLink Guard பகுப்பாய்வு சேவைக்கு அனுப்பப்படும். உண்மையான OTP, கடவுச்சொல், NIC அல்லது வங்கி கணக்கு எண்களை அனுப்ப வேண்டாம்.</string>
+    <string name="ai_sensitive_warning_title">OTP, PIN அல்லது கணக்கு எண்கள் இருக்கலாம்</string>
+    <string name="ai_sensitive_warning_body">இந்த உரையில் ரகசிய எண்கள், அட்டை/கணக்கு எண்கள் அல்லது அடையாள எண்கள் இருக்கலாம். அனுப்பும் முன் அந்த எண்களை மறைக்குமாறு பரிந்துரைக்கிறோம்.</string>
+    <string name="btn_redact_and_send">எண்களை மறைத்து அனுப்பு</string>
+    <string name="btn_send_securely">பாதுகாப்பாக அனுப்பு</string>
+    <string name="btn_send_without_redacting">அப்படியே அனுப்பு</string>
+
+    <!-- AI Error & Fallback States -->
+    <string name="ai_error_not_configured">இந்தப் பதிப்பில் AI ஆழ்ந்த சோதனை அமைக்கப்படவில்லை. வரம்பற்ற உள்ளூர் பாதுகாப்பு தொடர்ந்து செயல்படுகிறது.</string>
+    <string name="ai_error_input_too_long">செய்தி 2,000 எழுத்துகளுக்கு மேல் உள்ளது. AI சோதனைக்குச் செய்தியைச் சுருக்கவும்.</string>
+    <string name="ai_error_quota_exhausted">மாதாந்திர AI ஆழ்ந்த சோதனை வரம்பு முடிந்தது (0/5 மீதம்). வரம்பற்ற உள்ளூர் சோதனை தொடர்ந்து இயங்குகிறது.</string>
+    <string name="ai_error_rate_limited">இப்போது அதிக கோரிக்கைகள் உள்ளன. சற்றுப் பொறுத்து மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="ai_error_service_unavailable">AI ஆழ்ந்த சோதனை தற்காலிகமாகக் கிடைக்கவில்லை. பின்னர் முயற்சிக்கவும்.</string>
+    <string name="ai_error_bad_request">இந்தச் செய்தியை AI ஆழ்ந்த சோதனையால் செயலாக்க முடியவில்லை.</string>
+    <string name="ai_error_timeout">AI ஆழ்ந்த சோதனை நேரம் முடிந்தது. இணைய இணைப்பைச் சரிபார்த்து மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="ai_error_offline">இணைய இணைப்பு இல்லை. உங்கள் உள்ளூர் சோதனை அறிக்கை தொடர்ந்து கிடைக்கிறது.</string>
+    <string name="ai_error_invalid_response">AI சேவையிலிருந்து எதிர்பாராத பதில் வந்தது. மீண்டும் முயற்சிக்கவும்.</string>
+
+    <!-- Debug Preview Controls -->
+    <string name="ai_debug_preview_label">Debug முன்னோட்ட முறை</string>
+    <string name="ai_debug_preview_off">அமைக்கப்படவில்லை</string>
+    <string name="ai_debug_preview_success">AI மாதிரி</string>
+    <string name="ai_debug_preview_quota">429 வரம்பு</string>
 </resources>
